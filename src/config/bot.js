@@ -23,9 +23,9 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
-        type: 4,               // Custom
+        name: "Pornhub", // required by Discord API, not shown in the client
+        state: "Döenrboxbros Onlyfans Leak",     // this is what people actually see
+        type: 3,               // Custom
       },
     ],
   },
@@ -161,11 +161,11 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "Femcoins",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "Femcoins",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "€",
     },
 
     // Starting balance for new users.
@@ -182,8 +182,8 @@ export const botConfig = {
     workMax: 100,
 
     // Beg command random payout range.
-    begMin: 5,
-    begMax: 50,
+    begMin: 1,
+    begMax: 69,
 
     // Command cooldowns (milliseconds).
     cooldowns: {
@@ -316,7 +316,7 @@ export const botConfig = {
       defaultCriteria: "none",
 
       // Days used when `defaultCriteria` is `account_age`.
-      defaultAccountAgeDays: 7,
+      defaultAccountAgeDays: 1,
 
       // Member count threshold used when `defaultCriteria` is `server_size`.
       // Example: 1000 means auto-verify if server has fewer than 1000 members.
@@ -328,7 +328,7 @@ export const botConfig = {
       maxAccountAge: 365,
 
       // If true, user receives a DM after verification.
-      sendDMNotification: true,
+      sendDMNotification: false,
 
       // Human-readable descriptions for each criteria mode.
       criteria: {
@@ -434,13 +434,13 @@ export const botConfig = {
   // GENERIC BOT MESSAGES
   // =========================
   messages: {
-    noPermission: "You do not have permission to use this command.",
-    cooldownActive: "Please wait {time} before using this command again.",
-    errorOccurred: "An error occurred while executing this command.",
+    noPermission: "Du kannst den Kanal nicht nutzen du Spaßt",
+    cooldownActive: "machma' halblang! Warte {time} bevor du diesen Command wieder benutzt.",
+    errorOccurred: "Fehler. Skill Issiue.",
     missingPermissions:
-      "I am missing required permissions to perform this action.",
-    commandDisabled: "This command has been disabled.",
-    maintenanceMode: "The bot is currently in maintenance mode.",
+      "Bin dafür zu deppert.",
+    commandDisabled: "Der Command wurde deaktiviert, Skill Issiue.",
+    maintenanceMode: "Ich hab gerade Pause du Spaßt",
   },
 
   // =========================
@@ -449,20 +449,20 @@ export const botConfig = {
   // Set any feature to `false` to disable it globally.
   features: {
     // Core systems.
-    economy: true,
+    economy: false,
     leveling: true,
-    moderation: true,
-    logging: true,
-    welcome: true,
+    moderation: false,
+    logging: false,
+    welcome: false,
 
     // Community engagement systems.
-    tickets: true,
-    giveaways: true,
-    birthday: true,
-    counter: true,
+    tickets: false,
+    giveaways: false,
+    birthday: false,
+    counter: false,
 
     // Security and self-service systems.
-    verification: true,
+    verification: false,
     reactionRoles: true,
     joinToCreate: true,
 
@@ -473,7 +473,7 @@ export const botConfig = {
     utility: true,
     community: true,
     fun: true,
-    music: true,
+    music: false,
   },
 };
 
